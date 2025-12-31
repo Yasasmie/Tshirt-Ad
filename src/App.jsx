@@ -191,7 +191,7 @@ export default function App() {
           <motion.div initial={{ opacity: 0, scale: 0.9 }} animate={{ opacity: 1, scale: 1 }} className="relative">
             <div className="absolute -inset-10 bg-amber-500/20 blur-[100px] rounded-full opacity-30"></div>
             <div className="relative bg-slate-900 border border-white/10 p-4 rounded-[2.5rem] overflow-hidden">
-               <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&q=80&w=800" alt="T-Shirt Business" className="rounded-[2rem] w-full" />
+               <img src="/images/tshirt.jpg" alt="T-Shirt Business" className="rounded-[2rem] w-full" />
                <div className="absolute top-8 right-8 bg-white text-black p-4 rounded-2xl font-bold shadow-2xl flex flex-col items-center">
                   <Percent className="text-amber-600 mb-1" />
                   <span className="text-xs">LIMITED</span>
